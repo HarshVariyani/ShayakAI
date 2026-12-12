@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahayak AI — Citizen Public Service Helper | Gemini for Bharat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="tricolor-bar"></div>
+
+  <div class="privacy-banner">
+    <div class="container privacy-banner-inner">
+      <div class="privacy-pill">
+        <span class="dot-live"></span>
+        <span data-i18n="privacyMode">Zero-Storage Privacy Mode Active • No Aadhaar, OTP, or Bank Passwords Collected</span>
+      </div>
+      <div data-i18n="officialDomains">Redirects strictly to verified .gov.in portals</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">स</div>
+        <div class="brand-text">
+          <strong>Sahayak AI</strong>
+          <span data-i18n="brandSub">Citizen Public Service Helper</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#helper" data-i18n="navHelper">3-Step Helper</a>
+        <a href="#assistant" data-i18n="navChat">Voice &amp; Chat</a>
+        <a href="#governance" data-i18n="navSafety">Safety &amp; Testing</a>
+        <a href="#idea-sheet" data-i18n="navIdeaSheet">1-Page Idea Sheet</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge" data-i18n="heroBadge">Gemini for Bharat • Governance AI Solution</div>
+          <h1 data-i18n="heroTitle">Public Services &amp; Scholarships Made Simple in Your Own Language</h1>
+          <p class="lead" data-i18n="heroLead">
+            Sahayak AI helps citizens discover eligible government schemes like National Scholarship Portal (NSP), Ayushman Bharat, and RTE in simple everyday words—without agents, middlemen, or sharing sensitive IDs.
+          </p>
+          <div class="hero-actions">
+            <a href="#helper" class="btn btn-primary" data-i18n="heroCtaPrimary">Start 3-Step Scheme Finder</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>0%</strong>
+              <span data-i18n="statStorage">Personal ID Storage</span>
+            </div>
+            <div class="stat-item">
+              <strong>3 Steps</strong>
+              <span data-i18n="statSteps">Ask, Match &amp; Guide</span>
+            </div>
+            <div class="stat-item">
+              <strong>.gov.in</strong>
+              <span data-i18n="statOfficial">Verified Official Redirects</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h3 data-i18n="howWorksTitle">How Sahayak AI Works in 3 Steps</h3>
+          <div class="mini-steps">
+            <div class="mini-step">
+              <div class="step-num">1</div>
+              <div>
+                <strong data-i18n="step1ShortTitle">Ask &amp; Check (Basic Profile)</strong>
+                <p data-i18n="step1ShortDesc">Speak or type class/course, family income bracket, state, and category in Hindi, English, or regional languages.</p>
+              </div>
+            </div>
+            <div class="mini-step">
+              <div class="step-num">2</div>
+              <div>
+                <strong data-i18n="step2ShortTitle">Instant Scheme Match</strong>
+                <p data-i18n="step2ShortDesc">Filters official portals like scholarships.gov.in to show eligible schemes and a clear document checklist.</p>
+              </div>
+            </div>
+            <div class="mini-step">
+              <div class="step-num">3</div>
+              <div>
+                <strong data-i18n="step3ShortTitle">Error-Free Guided Filing</strong>
+                <p data-i18n="step3ShortDesc">Explains OTR, FaceAuth, and NPCI bank seeding step-by-step before safely redirecting to the .gov.in portal.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive 3-Step Helper -->
+    <section id="helper" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="helperTitle">Try Sahayak AI — 3-Step Citizen Helper</h2>
+          <p data-i18n="helperSubtitle">Check your eligibility safely without entering your Aadhaar number, OTP, or bank password.</p>
+        </div>
+
+        <div class="helper-shell">
+          <div class="stepper-bar" role="tablist">
+            <button type="button" class="stepper-tab active" data-step="1">
+              <span class="badge-num">1</span>
+              <span data-i18n="tab1">Ask &amp; Check</span>
+            </button>
+            <button type="button" class="stepper-tab" data-step="2">
+              <span class="badge-num">2</span>
+              <span data-i18n="tab2">Match &amp; Checklist</span>
+            </button>
+            <button type="button" class="stepper-tab" data-step="3">
+              <span class="badge-num">3</span>
+              <span data-i18n="tab3">Guided Filing</span>
+            </button>
+          </div>
+
+          <div class="helper-body">
+            <!-- Step 1 -->
+            <div class="step-panel active" id="step-1">
+              <div class="safety-strip">
+                <span data-i18n="safetyStrip1">Privacy Shield: Only enter general profile ranges. Never type Aadhaar numbers, passwords, or OTPs.</span>
+                <button type="button" class="btn btn-outline btn-sm" id="clearSessionBtn" data-i18n="clearBtn">Clear Session (Auto-Delete)</button>
+              </div>
+
+              <div class="preset-row">
+                <span class="preset-label" data-i18n="quickPresets">Quick Citizen Profiles:</span>
+                <button type="button" class="preset-chip" data-preset="college" data-i18n="presetCollege">College Student (NSP)</button>
+                <button type="button" class="preset-chip" data-preset="girl" data-i18n="presetGirl">Girl Child / Technical</button>
+                <button type="button" class="preset-chip" data-preset="school" data-i18n="presetSchool">School / RTE Admission</button>
+                <button type="button" class="preset-chip" data-preset="family" data-i18n="presetFamily">Family Health &amp; Ration</button>
+              </div>
+
+              <form id="profileForm" class="form-grid">
+                <div class="field full">
+                  <label for="voiceQuery" data-i18n="labelVoice">Describe what help you need (Optional Voice / Text)</label>
+                  <div class="voice-box">
+                    <input type="text" id="voiceQuery" placeholder="e.g., I am a B.Sc. student with family income under 2.5 lakh looking for NSP scholarship" />
+                    <button type="button" class="btn btn-outline" id="micBtn" title="Speak in English or Hindi">🎤 <span data-i18n="micText">Speak</span></button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="needCategory" data-i18n="labelNeed">Service Area</label>
+                  <select id="needCategory">
+                    <option value="all">All Public Services &amp; Scholarships</option>
+                    <option value="education">Education &amp; Scholarships (NSP / RTE / Loans)</option>
+                    <option value="health">Healthcare (Ayushman Bharat PM-JAY)</option>
+                    <option value="welfare">Food, Housing &amp; Social Security (PDS / Ujjwala / PMAY)</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="eduLevel" data-i18n="labelEdu">Education / Applicant Stage</label>
+                  <select id="eduLevel">
+                    <option value="college">College / Undergraduate / Post-Matric</option>
+                    <option value="technical">Technical / Engineering / Degree (Girl/Merit)</option>
+                    <option value="school_high">School (Class 9–12 / Pre-Matric)</option>
+                    <option value="school_elem">Elementary School Admission (Age 6–14)</option>
+                    <option value="family">Head of Household / Family Support</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="incomeBracket" data-i18n="labelIncome">Annual Family Income Range</label>
+                  <select id="incomeBracket">
+                    <option value="low">Below ₹1,00,000 (EWS / BPL)</option>
+                    <option value="mid" selected>₹1,00,000 – ₹2,50,000</option>
+                    <option value="upper_mid">₹2,50,000 – ₹8,00,000</option>
+                    <option value="high">Above ₹8,00,000</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="socialCategory" data-i18n="labelCategory">Category / Special Eligibility</label>
+                  <select id="socialCategory">
+                    <option value="general_ews">General / EWS (Economically Weaker Section)</option>
+                    <option value="sc_st">SC / ST</option>
+                    <option value="obc">OBC</option>
+                    <option value="minority">Minority Community</option>
+                    <option value="girl">Girl Student / Girl Child</option>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <label for="stateSelect" data-i18n="labelState">State / UT</label>
+                  <select id="stateSelect">
+                    <option value="All India">All India (Central Schemes)</option>
+                    <option value="Bihar">Bihar</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Other State">Other State / UT</option>
+                  </select>
+                </div>
+              </form>
+
+              <div class="helper-footer">
+                <span class="muted-note" id="sessionStatusText" data-i18n="sessionZero">Zero-storage session: Data stays only in your browser tab.</span>
+                <button type="button" class="btn btn-primary" id="findSchemesBtn" data-i18n="findBtn">Match Eligible Schemes →</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step-panel" id="step-2">
+              <div class="safety-strip">
+                <span id="matchSummaryText">Showing verified public schemes matched to your profile.</span>
+                <button type="button" class="btn btn-outline btn-sm" id="backToStep1Btn" data-i18n="editProfileBtn">← Edit Profile</button>
+              </div>
+
+              <div class="schemes-grid" id="matchedSchemesContainer"></div>
+
+              <div class="helper-footer">
+                <span data-i18n="mismatchTipFooter">Tip: Check off every document above and verify exact spelling &amp; DOB match across Aadhaar &amp; certificates.</span>
+                <button type="button" class="btn btn-primary" id="goToStep3Btn" data-i18n="proceedStep3Btn">Proceed to Step 3: Guided Filing →</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step-panel" id="step-3">
+              <div class="safety-strip">
+                <span data-i18n="step3Safety">Error-Free Filing Guide: Complete these 4 official stages and avoid the 2 biggest rejection traps.</span>
+                <button type="button" class="btn btn-outline btn-sm" id="backToStep2Btn" data-i18n="backSchemesBtn">← Back to Schemes</button>
+              </div>
+
+              <div class="roadmap-grid">
+                <div class="roadmap-card">
+                  <div class="stage-tag" data-i18n="stage1Tag">Stage 1 • Register</div>
+                  <h4 data-i18n="stage1Title">Generate OTR Reference</h4>
+                  <p data-i18n="stage1Desc">Visit scholarships.gov.in, verify mobile via OTP, and submit Aadhaar details to receive a temporary OTR reference number.</p>
+                </div>
+                <div class="roadmap-card">
+                  <div class="stage-tag" data-i18n="stage2Tag">Stage 2 • Verify</div>
+                  <h4 data-i18n="stage2Title">Mobile Face Authentication</h4>
+                  <p data-i18n="stage2Desc">Install both <strong>NSP OTR</strong> and <strong>UIDAI AadhaarFaceRD</strong> Android apps, scan face in bright light to get your 14-digit OTR ID.</p>
+                </div>
+                <div class="roadmap-card">
+                  <div class="stage-tag" data-i18n="stage3Tag">Stage 3 • Apply</div>
+                  <h4 data-i18n="stage3Title">Apply &amp; DigiLocker Upload</h4>
+                  <p data-i18n="stage3Desc">Log in with your 14-digit OTR ID (apply for 1 merit + welfare schemes in AY 2026–27) and fetch certificates via DigiLocker.</p>
+                </div>
+                <div class="roadmap-card">
+                  <div class="stage-tag" data-i18n="stage4Tag">Stage 4 • Track</div>
+                  <h4 data-i18n="stage4Title">NPCI Seeding &amp; L1/L2 Check</h4>
+                  <p data-i18n="stage4Desc">Confirm active Aadhaar-bank NPCI seeding (not just KYC), ask your college Nodal Officer (INO) for L1 approval, and track PFMS.</p>
+                </div>
+              </div>
+
+              <div class="hurdles-grid">
+                <div class="hurdle-box">
+                  <h4 data-i18n="hurdle1Title">⚠️ Hurdle 1 Guard: Technical Auth &amp; NPCI Failures</h4>
+                  <p data-i18n="hurdle1Desc">Students often confuse standard bank KYC with active Aadhaar-bank seeding on the NPCI mapper, causing DBT payment bounces. Always ask your bank for "NPCI Aadhaar Seeding" and complete FaceAuth in bright lighting.</p>
+                </div>
+                <div class="hurdle-box">
+                  <h4 data-i18n="hurdle2Title">⚠️ Hurdle 2 Guard: Document Mismatches &amp; L1 Delays</h4>
+                  <p data-i18n="hurdle2Desc">Even minor spelling or date-of-birth differences across Aadhaar, mark sheets, and income/caste certificates trigger DigiLocker rejections. Also notify your college Nodal Officer immediately after submitting online.</p>
+                </div>
+              </div>
+
+              <div class="helper-footer">
+                <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="openNspOfficial">Open Official scholarships.gov.in ↗</a>
+                <button type="button" class="btn btn-outline" id="resetEndBtn" data-i18n="endSessionBtn">End &amp; Wipe Session Data</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voice & Chat Assistant + Jingle Awareness -->
+    <section id="assistant" class="section section-alt">
+      <div class="container two-col">
+        <div class="card-box">
+          <h3 data-i18n="chatTitle">Ask Sahayak AI in Simple Language</h3>
+          <p class="lead-small" style="color:var(--muted); margin-top:0; font-size:0.9rem;" data-i18n="chatSub">
+            Get instant plain-language answers on NSP scholarships, NPCI bank seeding, FaceAuth apps, and Ayushman Bharat.
+          </p>
+
+          <div class="chat-window" id="chatWindow">
+            <div class="msg bot" data-i18n="chatWelcome">
+              Namaste! I am Sahayak AI. Ask me about scholarships, FaceAuth, NPCI bank seeding, Ayushman Bharat, or required documents—no Aadhaar or OTP needed.
+            </div>
+          </div>
+
+          <div class="chat-quick">
+            <button type="button" class="preset-chip chat-q" data-q="npci" data-i18n="qNpci">What is NPCI seeding?</button>
+            <button type="button" class="preset-chip chat-q" data-q="faceauth" data-i18n="qFace">Which apps for FaceAuth?</button>
+            <button type="button" class="preset-chip chat-q" data-q="mismatch" data-i18n="qMismatch">Name mismatch fix?</button>
+            <button type="button" class="preset-chip chat-q" data-q="ayushman" data-i18n="qAyushman">Ayushman Bharat help</button>
+          </div>
+
+          <div class="chat-input-row">
+            <input type="text" id="chatInput" placeholder="Type a question in English or Hindi..." />
+            <button type="button" class="btn btn-secondary" id="chatSendBtn" data-i18n="sendBtn">Ask</button>
+          </div>
+        </div>
+
+        <div class="card-box">
+          <h3 data-i18n="jingleTitle">30-Second Citizen Awareness Jingle</h3>
+          <p style="color:var(--muted); margin-top:0; font-size:0.9rem;" data-i18n="jingleSub">
+            Designed to help students and families skip middlemen and apply directly on official portals.
+          </p>
+
+          <div class="lang-switch" style="margin-bottom:0.5rem;">
+            <button type="button" class="lang-btn active jingle-tab" data-jlang="hi">हिन्दी (Hindi)</button>
+            <button type="button" class="lang-btn jingle-tab" data-jlang="en">English</button>
+          </div>
+
+          <div class="jingle-box" id="jingleText"></div>
+
+          <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="playJingleBtn">🔊 <span data-i18n="listenJingle">Listen Aloud</span></button>
+            <button type="button" class="btn btn-outline btn-sm" id="stopJingleBtn" data-i18n="stopJingle">Stop Audio</button>
+          </div>
+          <p style="font-size:0.8rem; color:var(--muted); margin-top:0.75rem;" data-i18n="jingleNote">
+            Tip: Share this audio message at college helpdesks and village community centers so students never pay touts or agents.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance: Data Safety, Testing, Risk -->
+    <section id="governance" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="govTitle">Built for Trust: Safety, Pilot Testing &amp; Risk Control</h2>
+          <p data-i18n="govSub">Every citizen-facing AI helper must protect privacy, prove accuracy in the field, and manage policy changes.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="pillar1Title">1. Keeping Personal Data Safe</h3>
+            <ul>
+              <li data-i18n="p1a"><strong>No Sensitive IDs:</strong> Never asks for Aadhaar numbers, bank passwords, or OTPs.</li>
+              <li data-i18n="p1b"><strong>Zero-Storage Sessions:</strong> Anonymises inputs and auto-deletes chat history when the session ends.</li>
+              <li data-i18n="p1c"><strong>Official Links Only:</strong> Redirects strictly to verified <code>.gov.in</code> portals to stop phishing and agent fraud.</li>
+            </ul>
+          </div>
+
+          <div class="pillar-card">
+            <h3 data-i18n="pillar2Title">2. How We Test It</h3>
+            <ul>
+              <li data-i18n="p2a"><strong>50-Applicant Pilot:</strong> Test with 50 first-time school and college applicants across urban and rural helpdesks.</li>
+              <li data-i18n="p2b"><strong>Core Metrics:</strong> Measure eligibility accuracy, plain-language comprehension, and form completion time.</li>
+              <li data-i18n="p2c"><strong>Hurdle Check:</strong> Track reduction in FaceAuth, NPCI seeding, and DigiLocker mismatch rejections.</li>
+            </ul>
+          </div>
+
+          <div class="pillar-card">
+            <h3 data-i18n="pillar3Title">3. Key Risk &amp; Mitigation</h3>
+            <ul>
+              <li data-i18n="p3a"><strong>Primary Risk:</strong> The AI could suggest outdated eligibility rules or deadlines if official portal updates are not synced regularly.</li>
+              <li data-i18n="p3b"><strong>Mitigation:</strong> Display last-synced dates, pull rules from official circulars, and always link directly to the live <code>.gov.in</code> notice.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- One-Page Idea Sheet (For Question 5 Canvas / Screenshot) -->
+    <section id="idea-sheet" class="section section-alt">
+      <div class="container">
+        <div class="section-head no-print">
+          <h2 data-i18n="sheetSectionTitle">One-Page Idea Sheet (Gemini for Bharat — Question 5)</h2>
+          <p data-i18n="sheetSectionSub">Clean summary sheet ready for review, printing, or taking your submission screenshot.</p>
+        </div>
+
+        <div class="idea-sheet">
+          <div class="idea-sheet-header">
+            <h3>SAHAYAK AI — CITIZEN PUBLIC SERVICE HELPER</h3>
+            <div class="no-print" style="display:flex; gap:0.5rem;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">🖨️ Print / Save PDF</button>
+            </div>
+          </div>
+
+          <table class="idea-sheet-table">
+            <tr>
+              <td class="label-col">1. What It Does</td>
+              <td>
+                A multilingual voice-and-text guide that explains government schemes (like NSP scholarships, Ayushman Bharat, and RTE) in everyday language, checks eligibility, and prevents middleman fraud.
+              </td>
+            </tr>
+            <tr>
+              <td class="label-col">2. How It Works (3 Steps)</td>
+              <td>
+                <p style="margin:0 0 0.45rem;"><strong>• Step 1 — Share Basic Info:</strong> User speaks or types their class/course, family income range, and state in Hindi, English, or regional languages.</p>
+                <p style="margin:0 0 0.45rem;"><strong>• Step 2 — Instant Scheme Match:</strong> AI filters official portals (<code>scholarships.gov.in</code>) to show eligible schemes and a simple document checklist.</p>
+                <p style="margin:0;"><strong>• Step 3 — Error-Free Guidance:</strong> AI explains OTR registration, NPCI bank seeding, and directs the user safely to the official website.</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="label-col">3. Keeping Personal Data Safe</td>
+              <td>
+                <p style="margin:0 0 0.45rem;"><strong>• No Sensitive IDs:</strong> Never collects Aadhaar numbers, passwords, or OTPs.</p>
+                <p style="margin:0 0 0.45rem;"><strong>• Auto-Delete Sessions:</strong> Chat history clears automatically after the session ends.</p>
+                <p style="margin:0;"><strong>• Official Links Only:</strong> Redirects strictly to verified <code>.gov.in</code> domains.</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="label-col">4. Testing &amp; Key Risk</td>
+              <td>
+                <p style="margin:0 0 0.45rem;"><strong>• How We Test:</strong> Pilot run with 50 college/school applicants across urban and rural helpdesks to check clarity and success rates.</p>
+                <p style="margin:0;"><strong>• Primary Risk:</strong> Outdated scheme deadlines or rule changes causing wrong guidance if the database is not updated in real time.</p>
+              </td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="answer-150-box no-print">
+          <div class="answer-header">
+            <strong>150-Word Written Answer (148 words) — Ready for Question 5 Text Box</strong>
+            <button type="button" class="btn btn-secondary btn-sm" id="copyAnswerBtn">📋 Copy 148-Word Answer</button>
+          </div>
+          <div id="answer150Text" style="font-size:0.92rem; color:var(--text);">
+            Sahayak AI is a voice-and-chat assistant that helps citizens find eligible government scholarships and welfare schemes in simple local languages.<br /><br />
+            <strong>How it works in 3 steps:</strong><br />
+            1. Ask &amp; Check: The citizen speaks or types their basic profile (education level, income bracket, state, and category) in their preferred language.<br />
+            2. Match &amp; Verify: Sahayak AI matches them with verified schemes on official portals like NSP and lists exact required documents.<br />
+            3. Guided Filing: It provides step-by-step instructions and checks certificate details before redirecting to the official portal.<br /><br />
+            <strong>Data Safety:</strong> It uses zero-storage sessions, anonymises inputs, and never asks for Aadhaar numbers, OTPs, or bank passwords.<br />
+            <strong>Testing Plan:</strong> We would test it with 50 first-time student applicants and rural college helpdesks to measure accuracy, comprehension, and form completion time.<br />
+            <strong>Key Risk:</strong> The AI could suggest outdated eligibility rules or deadlines if official portal updates are not synced regularly.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p style="margin:0 0 0.35rem;">
+        <strong>Sahayak AI</strong> — Citizen Public Service Helper Prototype (Gemini for Bharat • Governance)
+      </p>
+      <p style="margin:0; font-size:0.8rem; color:#94a3b8;">
+        Always verify final applications on official portals:
+        <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">scholarships.gov.in</a> •
+        <a href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer">beneficiary.nha.gov.in</a> •
+        <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer">digilocker.gov.in</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
